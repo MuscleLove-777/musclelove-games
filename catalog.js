@@ -1736,5 +1736,19 @@ window.ML_CATALOG = [
     "category": "パズル・頭脳",
     "glyph": "🏙️",
     "color": 2
+  },
+  {
+    "title": "一筆ジム巡回",
+    "genre": "One-Stroke Trail",
+    "url": "https://muscle-circuit-trail.vercel.app/",
+    "img": "images/poster_circuit_trail.svg",
+    "desc_ja": "ジムのすべての通路を一度ずつ通ろう。行き止まりから一手戻れる、全4コースの一筆書きパズル。",
+    "desc_en": "Walk every gym corridor exactly once. Backtrack at dead ends and solve four one-stroke routes.",
+    "id": "muscle-circuit-trail",
+    "folder": "muscle-circuit-trail",
+    "entry": "index.html",
+    "category": "パズル・頭脳",
+    "glyph": "👟",
+    "color": 3
   }
 ];
