@@ -1749,5 +1749,19 @@
     "category": "パズル・頭脳",
     "glyph": "👟",
     "color": 3
+  },
+  {
+    "title": "プレートホップ",
+    "genre": "Peg Jump Puzzle",
+    "url": "https://muscle-plate-hop.vercel.app/",
+    "img": "images/poster_plate_hop.svg",
+    "desc_ja": "隣のプレートを飛び越して片付け、★の穴に最後の1枚を残そう。一手戻せる全4ラック。",
+    "desc_en": "Jump over adjacent weight plates to remove them. Leave the last plate on the star across four racks, with undo.",
+    "id": "muscle-plate-hop",
+    "folder": "muscle-plate-hop",
+    "entry": "index.html",
+    "category": "パズル・頭脳",
+    "glyph": "🟠",
+    "color": 3
   }
 ]
