@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <title>筋肉ジム区画パズル</title>
+  <defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#17271d"/><stop offset="1" stop-color="#10171b"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <path d="M0 554h1200" stroke="#536958" stroke-width="3"/>
+  <g transform="translate(742 112)" stroke-width="5">
+    <rect width="338" height="398" rx="26" fill="#1d2921" stroke="#86a892"/>
+    <rect x="25" y="26" width="143" height="99" rx="11" fill="#244f3d" stroke="#75b292"/>
+    <rect x="180" y="26" width="131" height="213" rx="11" fill="#584329" stroke="#d2a85d"/>
+    <rect x="25" y="138" width="143" height="235" rx="11" fill="#423a65" stroke="#a79adb"/>
+    <rect x="180" y="252" width="131" height="121" rx="11" fill="#294858" stroke="#84bdcf"/>
+    <g fill="#fff3ce" font-family="sans-serif" font-size="44" font-weight="700" stroke="none">
+      <text x="45" y="90">2</text><text x="202" y="90">4</text><text x="45" y="211">4</text><text x="202" y="325">2</text>
+    </g>
+  </g>
+  <g fill="#f8e5a7" font-family="sans-serif" font-weight="700">
+    <text x="82" y="142" font-size="31" letter-spacing="4">MUSCLELOVE</text>
+    <text x="82" y="253" font-size="65">筋肉ジム</text>
+    <text x="82" y="344" font-size="70">区画パズル</text>
+    <text x="85" y="445" font-size="31" fill="#bdd5c3">数字を頼りに、マットを敷き詰めよう</text>
+  </g>
+</svg>

@@ -1764,5 +1764,19 @@ window.ML_CATALOG = [
     "category": "パズル・頭脳",
     "glyph": "🟠",
     "color": 3
+  },
+  {
+    "title": "筋肉ジム区画パズル",
+    "genre": "Rectangle Tiling Puzzle",
+    "url": "https://muscle-zone-builder.vercel.app/",
+    "img": "images/poster_zone_builder.svg",
+    "desc_ja": "数字と同じマス数の長方形でジムの床を区切ろう。4×4から6×6まで全3面。",
+    "desc_en": "Cover the gym floor with rectangles whose areas match their clues. Solve three boards from 4 by 4 to 6 by 6.",
+    "id": "muscle-zone-builder",
+    "folder": "muscle-zone-builder",
+    "entry": "index.html",
+    "category": "パズル・頭脳",
+    "glyph": "🧩",
+    "color": 3
   }
 ];
