@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t">
+  <title id="t">スタジオ照明係：光の広がる照明配置図</title>
+  <rect width="800" height="450" fill="#152c30"/>
+  <g transform="translate(65 61)">
+    <rect width="322" height="322" rx="15" fill="#102026" stroke="#72938b" stroke-width="4"/>
+    <g fill="#ecd78e">
+      <rect x="12" y="12" width="96" height="96" rx="6"/><rect x="114" y="12" width="96" height="96" rx="6"/>
+      <rect x="216" y="12" width="94" height="96" rx="6"/><rect x="12" y="114" width="96" height="96" rx="6"/>
+      <rect x="216" y="114" width="94" height="96" rx="6"/><rect x="12" y="216" width="96" height="94" rx="6"/>
+      <rect x="114" y="216" width="96" height="94" rx="6"/><rect x="216" y="216" width="94" height="94" rx="6"/>
+    </g>
+    <rect x="114" y="114" width="96" height="96" rx="6" fill="#0b1419" stroke="#a5ca9a" stroke-width="3"/>
+    <text x="162" y="184" fill="#cceab6" font-family="sans-serif" font-size="62" text-anchor="middle">4</text>
+    <g fill="#784e12" stroke="#fff2b5" stroke-width="8">
+      <circle cx="162" cy="60" r="23"/><circle cx="60" cy="162" r="23"/>
+      <circle cx="263" cy="162" r="23"/><circle cx="162" cy="263" r="23"/>
+    </g>
+  </g>
+  <g font-family="sans-serif" fill="#f5f1d4" font-weight="bold">
+    <text x="429" y="195" font-size="59">スタジオ</text><text x="427" y="287" font-size="86">照明係</text>
+  </g>
+</svg>
