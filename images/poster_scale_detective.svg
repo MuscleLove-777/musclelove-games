@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="重さの違うプレートを比べる天びん">
+  <rect width="640" height="360" rx="24" fill="#193b35"/>
+  <g fill="none" stroke="#709689" stroke-width="2"><rect x="20" y="20" width="600" height="320" rx="14"/><path d="M55 286h530M55 298h530" opacity=".5"/></g>
+  <path fill="#e2aa5b" d="M288 272l32-148 32 148z"/><rect x="243" y="265" width="154" height="16" rx="8" fill="#edca83"/>
+  <path d="M135 162l370-64" stroke="#f7d482" stroke-width="10" stroke-linecap="round"/>
+  <g fill="none" stroke="#acd3bd" stroke-width="4"><path d="M135 162l-58 65h116zm370-64l-58 65h116z"/></g>
+  <g fill="#86caae" stroke="#214b3e" stroke-width="8"><circle cx="135" cy="208" r="26"/><circle cx="505" cy="144" r="26"/></g>
+  <g fill="#214b3e"><circle cx="135" cy="208" r="7"/><circle cx="505" cy="144" r="7"/></g>
+  <g fill="#eff0d4"><path d="M65 225h140q-10 33-70 33t-70-33zm370-64h140q-10 33-70 33t-70-33z"/><circle cx="320" cy="130" r="11"/></g>
+</svg>
