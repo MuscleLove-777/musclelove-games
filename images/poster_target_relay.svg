@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title">
+  <title id="title">筋肉ターゲットリレー</title>
+  <rect width="800" height="450" fill="#101b1e"/>
+  <path d="M0 425 800 125v325H0z" fill="#1b3131"/>
+  <text x="62" y="132" fill="#c7fe67" font-family="sans-serif" font-size="22" font-weight="700">MUSCLELOVE</text>
+  <text x="62" y="202" fill="#f4f9f5" font-family="sans-serif" font-size="51" font-weight="800">TARGET</text>
+  <text x="62" y="262" fill="#f4f9f5" font-family="sans-serif" font-size="51" font-weight="800">RELAY</text>
+  <text x="64" y="325" fill="#c5d9d5" font-family="sans-serif" font-size="20">AIM FROM FOUR SIDES</text>
+  <g stroke="#5f8179" stroke-width="2" fill="#244341">
+    <rect x="477" y="113" width="63" height="63" rx="10"/><rect x="549" y="113" width="63" height="63" rx="10"/><rect x="621" y="113" width="63" height="63" rx="10"/>
+    <rect x="477" y="185" width="63" height="63" rx="10"/><rect x="549" y="185" width="63" height="63" rx="10" fill="#c7fe67"/><rect x="621" y="185" width="63" height="63" rx="10"/>
+    <rect x="477" y="257" width="63" height="63" rx="10"/><rect x="549" y="257" width="63" height="63" rx="10"/><rect x="621" y="257" width="63" height="63" rx="10"/>
+  </g>
+  <g fill="#f4f9f5" font-family="sans-serif" font-size="34" font-weight="800" text-anchor="middle">
+    <text x="508" y="156">3</text><text x="652" y="300">2</text><text x="580" y="228" fill="#101b1e">1</text>
+  </g>
+  <path d="M744 216h-93m0 0 18-18m-18 18 18 18" stroke="#c7fe67" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
