@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#15131a"/>
+  <circle cx="840" cy="300" r="300" fill="#231d2b"/>
+  <g transform="translate(840 300)">
+    <g stroke="#e9dccb" stroke-width="14" stroke-linecap="round">
+      <line x1="0" y1="-170" x2="0" y2="-280"/>
+      <line x1="147" y1="85" x2="242" y2="140"/>
+      <line x1="-147" y1="85" x2="-242" y2="140"/>
+      <line x1="120" y1="-120" x2="198" y2="-198"/>
+      <line x1="-170" y1="0" x2="-280" y2="0"/>
+    </g>
+    <g fill="#ff8a5c">
+      <circle cx="0" cy="-280" r="18"/><circle cx="242" cy="140" r="18"/><circle cx="-242" cy="140" r="18"/><circle cx="198" cy="-198" r="18"/><circle cx="-280" cy="0" r="18"/>
+    </g>
+    <circle r="170" fill="#2f2836"/>
+    <circle r="160" fill="none" stroke="#c9a25a" stroke-width="16"/>
+    <circle r="38" fill="#15131a"/>
+  </g>
+  <text x="70" y="250" fill="#ffd479" font-family="system-ui, sans-serif" font-size="40" font-weight="700">MUSCLELOVE</text>
+  <text x="70" y="340" fill="#f6f1ea" font-family="system-ui, sans-serif" font-size="78" font-weight="800">筋肉ペグスピン</text>
+  <text x="70" y="410" fill="#cfc6d6" font-family="system-ui, sans-serif" font-size="32">回るプレートにペグを打ち込め</text>
+</svg>

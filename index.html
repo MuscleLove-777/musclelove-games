@@ -5,31 +5,55 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
-<meta name="description" content="汗と筋肉の質感を楽しむ写真風ビジュアルと3つのポーズゲーム。AI生成の架空の成人女性が登場。127作品のゲームライブラリを、スマホ・PCから。">
+<meta name="description" content="筋肉ロッカーマッチ、リズム、色分けや3つのポーズゲーム。AI生成の架空の成人女性が登場。128作品のゲームライブラリを、スマホ・PCから。">
 <meta name="theme-color" content="#0b0e13">
 <link rel="canonical" href="https://musclelove-games.vercel.app/">
-<title>MuscleGeme — 筋肉は、主役だ。</title>
+<title>MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集</title>
 <link rel="stylesheet" href="geme.css">
-<link rel="stylesheet" href="brand-v3.css">
+<link rel="stylesheet" href="arcade.css">
 <script src="catalog.js" defer></script>
+<link rel="stylesheet" href="studio.css">
+<script src="studio.js" defer></script>
 <script src="geme.js" defer></script>
 </head>
 <body data-brand="v3">
 <a class="skip" href="#library">ゲーム一覧へ</a>
-<header class="nav"><a class="brand" href="./" aria-label="MuscleGeme ホーム"><span class="brand-mark">m<span>✳</span></span>MuscleGeme<span class="brand-dot">.</span></a><nav aria-label="メイン"><a href="#play">すぐ遊ぶ</a><a href="#library">ゲームを探す</a><button id="settings-button" class="text-button">設定</button></nav></header>
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="MuscleGeme ホーム"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#c4fb57"/><path d="M4 29 12 11H19L20 20L28 11H36L28 29H21L25 21L17 29L15 20L11 29Z" fill="#0b1020"/></svg>MuscleGeme<span>.</span></a>
+  <nav aria-label="メイン"><a href="#play">すぐ遊ぶ</a><a href="#library">ゲーム一覧</a><button id="settings-button" class="text-button" aria-label="設定"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7H8M14 7H21M3 17H12M18 17H21"/><circle cx="11" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg></button></nav>
+</header>
 <main>
-<section class="hero" aria-labelledby="hero-title">
-<div class="hero-copy"><p class="eyebrow"><span class="live-dot"></span> MUSCLELOVE / POWER COLLECTION</p><h1 id="hero-title">筋肉は、<br><span>主役だ。</span></h1><p class="lead">圧倒的なパワー。揺るがない存在感。<br>筋肉美女と、遊び尽くせ。</p><a href="#play" class="primary">さっそく遊ぶ <span>↗</span></a><p class="micro">登録なし。ダウンロードなし。自分のペースで。</p><div class="pose-select" role="group" aria-label="キャラクターを選ぶ"><button type="button" data-pose="0" aria-pressed="true">01 エメラルド</button><button type="button" data-pose="1" aria-pressed="false">02 クリムゾン</button><button type="button" data-pose="2" aria-pressed="false">03 プラチナ</button></div><div class="hero-footer"><span>01 / STRENGTH & PRESENCE</span><span>AI生成・架空の成人女性</span></div></div>
-<div class="hero-art"><img src="images/pose-emerald-slim-v5.png" id="hero-character" alt="汗をまとい発達した筋肉をダブルバイセップスポーズで示す架空の成人女性" width="1536" height="1024" fetchpriority="high"><span class="art-note">POWER COLLECTION / 01</span><span class="art-stamp">POWER<br>IN FOCUS</span></div>
+<section class="showcase" aria-labelledby="hero-title">
+  <img src="images/pose-emerald-slim-v5.png" id="hero-character" alt="ダブルバイセップスポーズを決める架空の成人女性" width="1536" height="1024" fetchpriority="high">
+  <div class="pick">
+    <p class="eyebrow" id="edition">FEATURED　 /　01</p>
+    <h1 id="hero-title">LOCKER <i>MATCH</i></h1>
+    <h2 id="pick-title">筋肉ロッカーマッチ</h2>
+    <p id="pitch">光るダンベルを3つタップ。次のギアを先読みして、7枠のトレーが埋まる前に消し切ろう。</p>
+    <div class="ctas"><a id="featured" href="https://muscle-locker-match.vercel.app/play.html" class="primary">▶　今すぐ遊ぶ</a><a class="browse" href="#library">全作品を見る ↓</a></div>
+    <div class="select-pick" role="group" aria-label="注目ゲームとキャラクターを選ぶ">
+      <button data-pose="0" aria-pressed="true">01　ロッカー</button>
+      <button data-pose="1" aria-pressed="false">02　リズム</button>
+      <button data-pose="2" aria-pressed="false">03　色分け</button>
+    </div>
+  </div>
+  <small class="credit">AI生成・架空の成人女性</small>
 </section>
-<div class="ticker" aria-hidden="true"><span>PURE STRENGTH.</span><span>✳</span><span>STRONG PRESENCE.</span><span>✳</span><span>MUSCLELOVE.</span><span>✳</span><span>PURE STRENGTH.</span></div>
-<section id="play" class="section"><div class="section-heading"><div><p class="eyebrow">PICK UP & PLAY</p><h2>そのパワーで、挑め。</h2></div><p>狙え。覚えろ。自分の記録を超えていけ。</p></div>
-<div class="quick-grid">
-<button class="quick-card coral" data-mode="timing"><img class="quick-art" src="images/pose-emerald-slim-v5.png" alt="" width="1536" height="1024" loading="lazy"><span class="card-top">01 <span>12ラウンド</span></span><span class="game-glyph" aria-hidden="true">◎</span><strong>ポーズキャッチ</strong><span>マーカーが緑のゾーンに来たらタップ。</span><span class="card-bottom">タイミングで遊ぶ <span>↗</span></span></button>
-<button class="quick-card mint" data-mode="memory"><img class="quick-art" src="images/pose-crimson-asian-v6.png" alt="" width="1536" height="1024" loading="lazy"><span class="card-top">02 <span>時間制限なし</span></span><span class="game-glyph" aria-hidden="true">▧</span><strong>ポーズペア</strong><span>カードをめくって、同じポーズを見つけよう。</span><span class="card-bottom">じっくり遊ぶ <span>↗</span></span></button>
-<button class="quick-card yellow" data-mode="sequence"><img class="quick-art" src="images/pose-platinum-asian-v6.png" alt="" width="1536" height="1024" loading="lazy"><span class="card-top">03 <span>全5ステージ</span></span><span class="game-glyph" aria-hidden="true">✳</span><strong>ポーズメモリー</strong><span>光る順番を覚えて、ポーズをつなごう。</span><span class="card-bottom">記憶で遊ぶ <span>↗</span></span></button>
-</div></section>
-<section id="library" class="section library"><div class="section-heading"><div><p class="eyebrow">THE GAME LIBRARY</p><h2>今日、何して遊ぶ？</h2></div><span id="total" class="count"></span></div><div class="search-row"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="ゲーム名・遊び方で検索" maxlength="100" aria-label="ゲーム名・遊び方で検索"></label><button id="favorites" class="outline" aria-pressed="false">♡ お気に入り</button><button id="random" class="outline">おまかせ ↗</button></div><div id="filters" class="filters" aria-label="ジャンル"></div><p id="result-count" class="micro" role="status" aria-live="polite"></p><div id="games" class="catalog-grid"></div><p id="empty" hidden>見つかりませんでした。検索語やジャンルを変えてみてください。</p><button id="more" class="outline load-more">もっと見る</button><noscript><p>ゲームを遊ぶにはブラウザのJavaScriptを有効にしてください。</p></noscript><details class="static-index"><summary>全作品のテキスト一覧</summary><div id="static-index"><a href="https://musclelove-mahjong-pro.vercel.app" rel="noopener noreferrer">筋肉麻雀PRO</a>
+<section id="play" class="instant" aria-label="ポーズゲーム">
+<button class="quick-card" data-mode="timing">
+ <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="23"/><circle cx="32" cy="32" r="13"/><path d="M32 32 56 8M48 8H56V16"/><circle cx="32" cy="32" r="3"/></svg>
+ <span><small>タイミング　/　12回</small><strong>ポーズキャッチ</strong></span><b>↗</b>
+</button>
+<button class="quick-card" data-mode="memory">
+ <svg viewBox="0 0 64 64"><rect x="9" y="10" width="30" height="40" rx="5" transform="rotate(-12 24 30)"/><rect x="25" y="14" width="30" height="42" rx="5"/><path d="m40 25 7 10-7 10-7-10Z"/></svg>
+ <span><small>絵合わせ　/　6ペア</small><strong>ポーズペア</strong></span><b>↗</b>
+</button>
+<button class="quick-card" data-mode="sequence">
+ <svg viewBox="0 0 64 64"><rect x="8" y="8" width="20" height="20" rx="5"/><rect x="36" y="8" width="20" height="20" rx="5" fill="currentColor"/><rect x="8" y="36" width="20" height="20" rx="5" fill="currentColor"/><rect x="36" y="36" width="20" height="20" rx="5"/></svg>
+ <span><small>順番当て　/　全5面</small><strong>ポーズメモリー</strong></span><b>↗</b>
+</button>
+</section>
+<section id="library" class="section library"><div class="section-heading"><div><p class="eyebrow">THE GAME LIBRARY</p><h2>ゲーム一覧</h2></div><span id="total" class="count"></span></div><div class="search-row"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="ゲーム名・遊び方で検索" maxlength="100" aria-label="ゲーム名・遊び方で検索"></label><button id="favorites" class="outline" aria-pressed="false">♡ お気に入り</button><button id="random" class="outline">おまかせ ↗</button></div><div id="filters" class="filters" aria-label="ジャンル"></div><p id="result-count" class="micro" role="status" aria-live="polite"></p><div id="games" class="catalog-grid"></div><p id="empty" hidden>見つかりませんでした。検索語やジャンルを変えてみてください。</p><button id="more" class="outline load-more">もっと見る</button><noscript><p>ゲームを遊ぶにはブラウザのJavaScriptを有効にしてください。</p></noscript><details class="static-index"><summary>全作品のテキスト一覧</summary><div id="static-index"><a href="https://musclelove-mahjong-pro.vercel.app" rel="noopener noreferrer">筋肉麻雀PRO</a>
 <a href="https://muscle-breath-sync.vercel.app" rel="noopener noreferrer">筋肉ブレスシンク</a>
 <a href="https://muscle-rope-skip.vercel.app" rel="noopener noreferrer">筋肉ロープスキップ</a>
 <a href="https://muscle-protein-hole.vercel.app" rel="noopener noreferrer">筋肉プロテインホール</a>
@@ -155,9 +179,10 @@
 <a href="https://muscle-locker-skyline.vercel.app/" rel="noopener noreferrer">ロッカー見晴らし図</a>
 <a href="https://muscle-circuit-trail.vercel.app/" rel="noopener noreferrer">一筆ジム巡回</a>
 <a href="https://muscle-plate-hop.vercel.app/" rel="noopener noreferrer">プレートホップ</a>
-<a href="https://muscle-zone-builder.vercel.app/" rel="noopener noreferrer">筋肉ジム区画パズル</a></div></details></section>
+<a href="https://muscle-zone-builder.vercel.app/" rel="noopener noreferrer">筋肉ジム区画パズル</a>
+<a href="https://muscle-peg-spin.vercel.app/" rel="noopener noreferrer">筋肉ペグスピン</a></div></details></section>
 <section class="club"><div><p class="eyebrow">A LITTLE MORE MUSCLELOVE</p><h2>その存在感を、<br>もっと近くに。</h2><p>作品のお知らせや、新しいビジュアルはこちら。</p></div><div class="club-links"><a href="https://x.com/MuscleGirlLove7" target="_blank" rel="noopener noreferrer">公式のお知らせ ↗</a><a href="https://www.patreon.com/cw/MuscleLove" target="_blank" rel="noopener noreferrer">クリエイターを応援 ↗</a><small>外部のブランドページへ移動します。</small></div></section>
-</main><footer><a class="brand" href="./">MuscleGeme.</a><p>筋肉美女の存在感を、ゲームの主役に。 — MuscleLove</p><button class="text-button" id="privacy-button">保存データについて</button></footer>
+</main><footer><a class="brand" href="index.html">MuscleGeme.</a><p>筋肉美女の存在感を、ゲームの主役に。 — MuscleLove</p><button class="text-button" id="privacy-button">保存データについて</button></footer>
 <dialog id="game-dialog" aria-labelledby="game-title"><div class="dialog-header"><div><p class="eyebrow">POSE STUDIO</p><h2 id="game-title"></h2></div><button id="close-game" class="icon-button" aria-label="ゲームを閉じる">×</button></div><div class="studio"><div class="studio-art"><img src="images/pose-emerald-slim-v5.png" id="studio-character" alt="汗をまといダブルバイセップスポーズを決める架空の成人女性" width="1536" height="1024"><p id="coach-message">自分のペースでいこう！</p></div><div class="studio-play"><p id="instructions"></p><div class="stats"><span id="round"></span><strong id="score"></strong></div><div id="game-board"></div><p id="feedback" role="status" aria-live="polite"></p><div class="game-actions"><button id="start-game" class="primary">スタート</button><button id="pause-game" class="outline" hidden>一時停止</button></div><p class="micro">閉じるとプレイ終了。音は鳴りません。</p></div></div></dialog>
-<dialog id="settings-dialog" aria-labelledby="settings-title"><div class="dialog-header"><h2 id="settings-title">あなたの遊び方</h2><button id="close-settings" class="icon-button" aria-label="設定を閉じる">×</button></div><label class="setting-row"><input id="save-setting" type="checkbox"> お気に入りと最高記録をこのブラウザに保存</label><label class="setting-row"><input id="motion-setting" type="checkbox"> アニメーションを控えめにする</label><p>新しいトップ画面と3つのポーズゲームには、ログイン・投稿・課金・アクセス解析への送信はありません。保存は任意で、このブラウザの中だけに残ります。</p><p>ライブラリの既存ゲームと外部ブランドページには、それぞれの保存・解析設定があります。</p><button id="clear-data" class="outline">この新画面の保存データを消す</button><p id="settings-status" role="status"></p></dialog>
+<dialog id="settings-dialog" aria-labelledby="settings-title"><div class="dialog-header"><h2 id="settings-title">あなたの遊び方</h2><button id="close-settings" class="icon-button" aria-label="設定を閉じる">×</button></div><label class="setting-row"><input id="save-setting" type="checkbox"> お気に入りと最高記録をこのブラウザに保存</label><label class="setting-row"><input id="motion-setting" type="checkbox"> アニメーションを控えめにする</label><p>新しいトップ画面と3つのポーズゲームには、ログイン・投稿・課金・アクセス解析への送信はありません。保存は任意で、このブラウザの中だけに残ります。</p><p>注目作品を含む各作品と外部ブランドページには、それぞれの保存・解析設定があります。</p><button id="clear-data" class="outline">この新画面の保存データを消す</button><p id="settings-status" role="status"></p></dialog>
 </body></html>

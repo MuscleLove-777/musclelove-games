@@ -1777,5 +1777,19 @@
     "category": "パズル・頭脳",
     "glyph": "🧩",
     "color": 3
+  },
+  {
+    "title": "筋肉ペグスピン",
+    "genre": "Spin Throw Arcade",
+    "url": "https://muscle-peg-spin.vercel.app/",
+    "img": "images/poster_peg_spin.svg",
+    "desc_ja": "回るプレートのすき間にペグを投げ刺そう。先に刺さったペグに当てたら終了。全5ステージのタイミングアーケード。",
+    "desc_en": "Throw pegs into a spinning plate without hitting the ones already stuck. Five stages of timing arcade action.",
+    "id": "muscle-peg-spin",
+    "folder": "muscle-peg-spin",
+    "entry": "index.html",
+    "category": "アクション",
+    "glyph": "🎯",
+    "color": 2
   }
 ]
