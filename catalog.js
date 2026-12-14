@@ -1792,5 +1792,19 @@ window.ML_CATALOG = [
     "category": "アクション",
     "glyph": "🎯",
     "color": 2
+  },
+  {
+    "title": "ジムのドミノマット",
+    "genre": "Domino Pairing Puzzle",
+    "url": "https://muscle-mat-domino.vercel.app/",
+    "img": "images/poster_mat_domino.svg",
+    "desc_ja": "隣り合う数字を2枚ずつつなぎ、同じ数字の組を繰り返さずにジムのマットを埋める全3面のパズル。",
+    "desc_en": "Pair adjacent numbers and use each domino combination once to fill the gym floor across three puzzles.",
+    "id": "muscle-mat-domino",
+    "folder": "muscle-mat-domino",
+    "entry": "index.html",
+    "category": "パズル・頭脳",
+    "glyph": "▧",
+    "color": 2
   }
 ];

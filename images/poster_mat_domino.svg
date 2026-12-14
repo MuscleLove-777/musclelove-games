@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">ジムのドミノマット</title>
+  <rect width="1200" height="630" fill="#141814"/>
+  <path d="M730 0h470v630H570Z" fill="#242e25"/>
+  <path d="M790 0 627 630M978 0 815 630M1166 0l-163 630" stroke="#3d493d" stroke-width="2"/>
+  <text x="76" y="119" font-family="sans-serif" font-size="30" letter-spacing="6" fill="#d6ee8f">MUSCLELOVE</text>
+  <g fill="#f4f6ed" font-family="sans-serif" font-size="78" font-weight="bold">
+    <text x="72" y="277">ジムの</text>
+    <text x="72" y="369">ドミノマット</text>
+  </g>
+  <text x="76" y="498" font-family="sans-serif" font-size="30" fill="#d6dece">数字をつないで、床を埋めよう。</text>
+  <g transform="translate(738 156) rotate(9 170 154)">
+    <rect width="324" height="313" rx="34" fill="#121b15" stroke="#52604e" stroke-width="3"/>
+    <g stroke="#121b15" stroke-width="7">
+      <rect x="20" y="20" width="186" height="83" rx="16" fill="#d6ee8f"/>
+      <rect x="208" y="20" width="94" height="177" rx="16" fill="#f5c69a"/>
+      <rect x="20" y="105" width="186" height="92" rx="16" fill="#a0ded0"/>
+      <rect x="20" y="199" width="282" height="92" rx="16" fill="#303e32"/>
+    </g>
+    <g fill="#182218" font-family="monospace" font-weight="bold" font-size="38" text-anchor="middle">
+      <text x="65" y="77">2</text><text x="159" y="77">2</text><text x="253" y="77">1</text>
+      <text x="65" y="171">1</text><text x="159" y="171">1</text><text x="253" y="171">2</text>
+    </g>
+    <path d="M112 49v29M112 137v29M238 108h30" stroke="#182218" stroke-opacity=".45" stroke-width="3"/>
+    <path d="M66 246h189" stroke="#d6ee8f" stroke-opacity=".55" stroke-dasharray="7 9" stroke-width="3"/>
+  </g>
+</svg>
