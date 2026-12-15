@@ -89,7 +89,6 @@
   #game-dialog #feedback {font-size:13px;margin:10px 0}
 }
 @media(max-height:640px) and (max-width:760px){
-  #game-dialog .studio-art {display:none}
   #game-dialog .dialog-header {margin-bottom:8px}
   #game-dialog .studio-play>.micro {margin-bottom:0}
 }
@@ -98,3 +97,20 @@
   body:not(.reduced-motion) #game-dialog .result-card {animation:studio-pop .18s ease-out}
 }
 @keyframes studio-pop {from{opacity:.5;transform:scale(.91)}}
+/* In-game portrait stays on the double biceps pose, independently of the carousel. */
+#game-dialog .studio-art{position:sticky;top:0;z-index:2;pointer-events:none}
+#game-dialog .studio-art img{width:100%;height:auto;aspect-ratio:1.85;object-fit:cover;object-position:50% 0}
+@media(max-width:760px){
+  #game-dialog{overflow:hidden;display:none}
+  #game-dialog[open]{display:flex;flex-direction:column}
+  #game-dialog .studio{display:flex;flex-direction:column;min-height:0}
+  #game-dialog .studio-art{flex:none;align-self:stretch}
+  #game-dialog .studio-art img{width:clamp(110px,36vw,170px);height:auto;aspect-ratio:1.8}
+  #game-dialog .studio-play{overflow-y:auto;min-height:0;scroll-padding:8px}
+}
+@media(max-height:540px) and (orientation:landscape){
+  #game-dialog .studio{display:grid;grid-template-columns:30% minmax(0,1fr);overflow-y:auto}
+  #game-dialog .studio-art{display:block;align-self:start}
+  #game-dialog .studio-art img{width:100%}
+  #game-dialog .studio-play{overflow:visible}
+}

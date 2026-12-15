@@ -55,10 +55,8 @@
     const game = catalog.find(g => g.id === id);
     if (!game) return;
     const art = poseArtwork[i];
-    for (const el of [$('hero-character'),$('studio-character')]) {
-      el.src = art;
-      el.alt = pose + 'のポーズを決める架空の成人女性';
-    }
+    $('hero-character').src = art;
+    $('hero-character').alt = pose + 'のポーズを決める架空の成人女性';
     $('edition').textContent = 'FEATURED　 /　0' + (i+1);
     $('hero-title').replaceChildren(first+' ',node('i',last));
     $('pick-title').textContent = game.title;
