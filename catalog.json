@@ -590,7 +590,7 @@
   {
     "title": "筋肉ルーレット",
     "genre": "Roulette",
-    "url": "https://muscle-roulette.vercel.app",
+    "url": "https://muscle-roulette-tau.vercel.app",
     "img": "images/poster_roulette.png",
     "desc_ja": "ルーレットを回して筋トレチャレンジをゲット！",
     "desc_en": "Spin the wheel and get a workout challenge!",
@@ -1515,7 +1515,7 @@
   {
     "title": "筋肉ブロック落とし3D",
     "genre": "Block Puzzle 3D",
-    "url": "https://tetris3d.vercel.app",
+    "url": "https://musclelove-block-drop-3d.vercel.app",
     "img": "images/img13.png",
     "desc_ja": "立体で積むブロック落としパズル。奥行きを読んで隙間を埋めろ！",
     "desc_en": "Stack falling blocks in 3D. Read the depth and fill every gap!",
@@ -1613,7 +1613,7 @@
   {
     "title": "筋肉フロー",
     "genre": "Flow Puzzle",
-    "url": "https://muscle-flow.vercel.app",
+    "url": "https://musclelove-flow.vercel.app",
     "img": "images/poster_flow.svg",
     "desc_ja": "同じ色のドットを線でつなぎ全マスを埋めるフロー系パズルゲーム。3難易度・タイムアタック",
     "desc_en": "Connect matching dots with paths to fill every cell on the grid. Three difficulty levels, time attack!",
