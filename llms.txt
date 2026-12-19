@@ -1,33 +1,33 @@
-# MuscleGeme — 筋肉は、主役だ。
+# MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集
 
-> 汗と筋肉の質感を楽しむ写真風ビジュアルと3つのポーズゲーム。AI生成の架空の成人女性が登場。127作品のゲームライブラリを、スマホ・PCから。
+> 筋肉ロッカーマッチ、リズム、色分けや3つのポーズゲーム。AI生成の架空の成人女性が登場。129作品のゲームライブラリを、スマホ・PCから。
 
 ## Main Pages
 
-- [Home](https://musclelove-777.github.io/musclelove-games/): main page of MuscleGeme — 筋肉は、主役だ。.
+- [Home](https://musclelove-777.github.io/musclelove-games/): main page of MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
 
 ## Articles (most recent)
 
-- [Home](https://musclelove-games.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://musclelove-mahjong-pro.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-breath-sync.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-rope-skip.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-protein-hole.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-focus-ring.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-pump-window.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-pose-chain.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-macro-sort.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-orbit-dodge.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-rep-rally.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-grid-guard.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-pulse-switch.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-mirror-pass.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-lane-lift.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-flip-lines.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-judgement-sprint.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-form-check.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-nonogram.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
-- [Home](https://muscle-flappy.vercel.app/): article on MuscleGeme — 筋肉は、主役だ。.
+- [Home](https://musclelove-games.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://musclelove-mahjong-pro.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-breath-sync.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-rope-skip.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-protein-hole.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-focus-ring.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-pump-window.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-pose-chain.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-macro-sort.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-orbit-dodge.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-rep-rally.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-grid-guard.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-pulse-switch.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-mirror-pass.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-lane-lift.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-flip-lines.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-judgement-sprint.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-form-check.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-nonogram.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
+- [Home](https://muscle-flappy.vercel.app/): article on MuscleGeme — 筋肉美女と遊ぶブラウザゲーム集.
 
 ## About this file
 
